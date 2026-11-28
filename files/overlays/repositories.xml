@@ -3467,6 +3467,18 @@
     <feed>https://github.com/olifre/olifre-portage/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>omnidiff</name>
+    <description lang="en">OmniDiff, a content-aware diff tool for code, pictures, archives, fonts and more</description>
+    <homepage>https://github.com/ivankovic/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>marko@ivankovic.me</email>
+      <name>Marko Ivankovic</name>
+    </owner>
+    <source type="git">https://github.com/ivankovic/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/ivankovic/gentoo-overlay.git</source>
+    <feed>https://github.com/ivankovic/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>omrifiji</name>
     <description lang="en">My personal overlay.</description>
     <homepage>https://github.com/OMRIFIJI/omrifiji-overlay</homepage>

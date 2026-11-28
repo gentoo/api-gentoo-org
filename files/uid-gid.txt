@@ -35,6 +35,8 @@
 # Please keep the list sorted by UID, GID, PROVIDER, NAME (in order),
 # and keep columns aligned (tab stops every 8 positions).
 #
+# Please DO NOT remove old entries, just change their PROVIDER to 'historical'.
+#
 # The wiki page at https://wiki.gentoo.org/wiki/UID_GID_Assignment_Table
 # should be kept in sync with this file.  The bin/update-wiki-table.py
 # helper script can be used for this.

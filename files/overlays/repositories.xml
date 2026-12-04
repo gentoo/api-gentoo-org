@@ -997,6 +997,18 @@
     <feed>https://github.com/junghans/cj-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>claybie</name>
+    <description lang="en">Overlay for bleeding-edge packages related to gaming and other misc. utilities</description>
+    <homepage>https://github.com/claybie/claybie-portage</homepage>
+    <owner type="person">
+      <email>claybie@shadowhare.org</email>
+      <name>claybie</name>
+    </owner>
+    <source type="git">https://github.com/claybie/claybie-portage.git</source>
+    <source type="git">git+ssh://git@github.com/claybie/claybie-portage.git</source>
+    <feed>https://github.com/claybie/claybie-portage/commits/clorb.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>coffeeknife-overlay</name>
     <description lang="en">personal overlay for packages i need</description>
     <homepage>https://github.com/coffeeknife/coffeeknife-overlay</homepage>

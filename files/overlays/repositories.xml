@@ -2422,6 +2422,18 @@
     <feed>https://github.com/iritmaximus/overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>irregularthanis</name>
+    <description lang="en">Personal overlay: CachyOS's signed EAC kernel, signed systemd-boot and NVIDIA modules for Easy Anti-Cheat Linux v2, and a setup tool</description>
+    <homepage>https://github.com/irregularthanis/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>evil.arthanis@gmail.com</email>
+      <name>irregularthanis</name>
+    </owner>
+    <source type="git">https://github.com/irregularthanis/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/irregularthanis/gentoo-overlay.git</source>
+    <feed>https://github.com/irregularthanis/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>ISKOverlay</name>
     <description lang="en">ISK Overlay</description>
     <homepage>https://github.com/ShirayukiHimeji/ISKOverlay</homepage>

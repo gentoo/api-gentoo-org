@@ -2224,6 +2224,18 @@
     <source type="git">https://codeberg.org/kelseythedreamer/headspace-repo.git</source>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>helixnebula</name>
+    <description lang="en">HelixNebula overlay focused on hardening, security and other software.</description>
+    <homepage>https://github.com/helixnebulatech/helixnebula-overlay</homepage>
+    <owner type="person">
+      <email>gentoo.vcm40p@helixnebula.tech</email>
+      <name>HelixNebula</name>
+    </owner>
+    <source type="git">https://github.com/helixnebulatech/helixnebula-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/helixnebulatech/helixnebula-overlay.git</source>
+    <feed>https://github.com/helixnebulatech/helixnebula-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>hep-forge</name>
     <description lang="en">Inofficial HEPForge ebuilds</description>
     <homepage>https://gitlab.com/APN-Pucky/gentoo-hep-forge</homepage>

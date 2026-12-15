@@ -1840,9 +1840,8 @@
       <email>rose@pinkro.se</email>
       <name>Rose Hellsing</name>
     </owner>
-    <source type="git">https://git.pinkro.se/Rose/gardenhouse/ebuilds.git</source>
-    <source type="git">git://git.pinkro.se/Rose/gardenhouse/ebuilds.git</source>
-    <feed>https://git.pinkro.se/Rose/gardenhouse/ebuilds.git/atom/</feed>
+    <source type="git">https://codeberg.org/Gardenhouse/ebuilds.git</source>
+    <feed>https://codeberg.org/Gardenhouse/ebuilds/rss/branch/main</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gbrlsnchs</name>

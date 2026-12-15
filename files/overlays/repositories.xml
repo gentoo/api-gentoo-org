@@ -2117,7 +2117,7 @@
     <description lang="en">Gurov's personal ebuild overlay</description>
     <homepage>https://github.com/Gur0v/gurov-overlay</homepage>
     <owner type="person">
-      <email>gurov@disroot.org</email>
+      <email>thuggerthugger1@duck.com</email>
       <name>Gurov</name>
     </owner>
     <source type="git">https://github.com/Gur0v/gurov-overlay.git</source>

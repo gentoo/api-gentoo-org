@@ -1801,8 +1801,7 @@
       <email>anton@sijanec.eu</email>
       <name>Anton Luka Šijanec</name>
     </owner>
-    <source type="git">https://ni.sijanec.eu/sijanec/g</source>
-    <feed>https://ni.sijanec.eu/sijanec/g/atom/?h=master</feed>
+    <source type="git">https://ni.sijanec.eu/git/sijanec/g</source>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gamerlay</name>

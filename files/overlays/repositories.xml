@@ -1272,17 +1272,6 @@
     <feed>https://cgit.gentoo.org/repo/user/Drauthius.git/atom/</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
-    <name>dwfreed</name>
-    <description lang="en">My random Gentoo packages</description>
-    <homepage>https://bitbucket.org/dwfreed/dwfreed.gentoo/</homepage>
-    <owner type="person">
-      <email>dwfreed@mtu.edu</email>
-      <name>Douglas Freed</name>
-    </owner>
-    <source type="git">https://bitbucket.org/dwfreed/dwfreed.gentoo</source>
-    <feed>https://bitbucket.org/dwfreed/dwfreed.gentoo/rss</feed>
-  </repo>
-  <repo quality="experimental" status="unofficial">
     <name>dwosky</name>
     <description lang="en">Dwosky's personal overlay</description>
     <homepage>https://codeberg.org/Dwosky/Dwosky-overlay</homepage>

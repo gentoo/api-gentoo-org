@@ -2633,7 +2633,6 @@
     </owner>
     <source type="git">git://www.ethgen.ch/gentoo/ket-overlay.git</source>
     <source type="git">http://www.ethgen.ch/git/gentoo/ket-overlay.git</source>
-    <source type="git">https://www.ethgen.ch/git/gentoo/ket-overlay.git</source>
     <feed>http://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=atom</feed>
     <!-- <feed>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=atom</feed> -->
     <!-- <feed>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=rss</feed> -->

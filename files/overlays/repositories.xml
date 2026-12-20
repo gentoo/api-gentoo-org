@@ -1017,7 +1017,7 @@
     </owner>
     <source type="git">https://github.com/coffeeknife/coffeeknife-overlay.git</source>
     <source type="git">git+ssh://github.com/coffeeknife/coffeeknife-overlay.git</source>
-    <feed>https://github.com/coffeeknife/coffeeknife-overlay/commits/master.atom</feed>
+    <feed>https://github.com/coffeeknife/coffeeknife-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>combinatorica-classica-overlay</name>

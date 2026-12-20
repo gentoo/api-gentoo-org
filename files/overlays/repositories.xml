@@ -2392,7 +2392,7 @@
     </owner>
     <source type="git">https://gitlab.com/HansvonHohenstaufen/imperium.git</source>
     <source type="git">git+ssh://git@gitlab.com/HansvonHohenstaufen/imperium.git</source>
-    <feed>https://gitlab.com/HansvonHohenstaufen/imperium/commits/main.atom</feed>
+    <feed>https://gitlab.com/HansvonHohenstaufen/imperium/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>inode64-overlay</name>

@@ -2969,7 +2969,7 @@
     </owner>
     <source type="git">https://codeberg.org/lordbaraa/gentoo-overlay.git</source>
     <source type="git">git+ssh://git@codeberg.org/lordbaraa/gentoo-overlay.git</source>
-    <feed>https://codeberg.org/lordbaraa/gentoo-overlay/commits/main.atom</feed>
+    <feed>https://codeberg.org/lordbaraa/gentoo-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>luke-jr</name>

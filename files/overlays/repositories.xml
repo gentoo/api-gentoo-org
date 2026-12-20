@@ -115,7 +115,7 @@
       <name>Stefan Menicanin</name>
     </owner>
     <source type="git">https://codeberg.org/ACoolioDude/acooliodude-overlay.git</source>
-    <feed>https://codeberg.org/ACoolioDude/acooliodude-overlay/commits/main.atom</feed>
+    <feed>https://codeberg.org/ACoolioDude/acooliodude-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>activehome</name>

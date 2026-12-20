@@ -4571,8 +4571,7 @@
     </owner>
     <source type="git">https://codeberg.org/zpuskas/sinustrom-gentoo-overlay.git</source>
     <source type="git">git+ssh://git@codeberg.org/zpuskas/sinustrom-gentoo-overlay.git</source>
-    <feed>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay/atom/branch/master</feed>
-    <feed>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay/rss/branch/master</feed>
+    <feed>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>sk-overlay</name>

@@ -2813,7 +2813,7 @@
     </owner>
     <source type="git">https://github.com/lima-limon-inc/lemon-lime-overlay.git</source>
     <source type="git">git+ssh://git@github.com/lima-limon-inc/lemon-lime-overlay.git</source>
-    <feed>https://github.com/lima-limon-inc/lemon-lime-overlay/commits/master.atom</feed>
+    <feed>https://github.com/lima-limon-inc/lemon-lime-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>lemonxah-overlay</name>

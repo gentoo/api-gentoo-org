@@ -1423,7 +1423,7 @@
     </owner>
     <source type="git">https://github.com/emlove/overlay.git</source>
     <source type="git">git+ssh://git@github.com/emlove/overlay.git</source>
-    <feed>https://github.com/emlove/overlay/commits/master.atom</feed>
+    <feed>https://github.com/emlove/overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>enlightenment-live</name>

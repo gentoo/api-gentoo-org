@@ -3343,7 +3343,7 @@
     </owner>
     <source type="git">https://github.com/Nowa-Ammerlaan/natinst.git</source>
     <source type="git">git+ssh://git@github.com/Nowa-Ammerlaan/natinst.git</source>
-    <feed>https://github.com/Nowa-Ammerlaan/natinst/commits/master.atom</feed>
+    <feed>https://github.com/Nowa-Ammerlaan/natinst/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>nbdy_overlay</name>

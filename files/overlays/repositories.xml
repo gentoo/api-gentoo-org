@@ -4407,7 +4407,7 @@
     </owner>
     <source type="git">https://github.com/nuclear06/GentooOverlay.git</source>
     <source type="git">git+ssh://git@github.com/nuclear06/GentooOverlay.git</source>
-    <feed>https://github.com/nuclear06/GentooOverlay.git/commits/master.atom</feed>
+    <feed>https://github.com/nuclear06/GentooOverlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>SarahMiaOverlay</name>

@@ -3438,7 +3438,7 @@
     </owner>
     <source type="git">https://github.com/houseofsuns/nongnu-elpa.git</source>
     <source type="git">git+ssh://git@github.com/houseofsuns/nongnu-elpa.git</source>
-    <feed>https://github.com/houseofsuns/nongnu-elpa/commits/master.atom</feed>
+    <feed>https://github.com/houseofsuns/nongnu-elpa/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>norayr-overlay</name>

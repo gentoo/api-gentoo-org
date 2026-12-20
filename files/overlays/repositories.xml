@@ -1895,7 +1895,7 @@
     </owner>
     <source type="git">https://github.com/CanuteTheGreat/gentoo-linux-surface-overlay.git</source>
     <source type="git">git+ssh://git@github.com/CanuteTheGreat/gentoo-linux-surface-overlay.git</source>
-    <feed>https://github.com/CanuteTheGreat/gentoo-linux-surface-overlay/commits/master.atom</feed>
+    <feed>https://github.com/CanuteTheGreat/gentoo-linux-surface-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gentoo-lomiri</name>

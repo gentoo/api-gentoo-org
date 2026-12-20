@@ -5352,7 +5352,7 @@
     </owner>
     <source type="git">https://github.com/MagelessMayhem/violet-funk.git</source>
     <source type="git">git+ssh://git@github.com/MagelessMayhem/violet-funk.git</source>
-    <feed>https://github.com/MagelessMayhem/violet-funk/commits/master.atom</feed>
+    <feed>https://github.com/MagelessMayhem/violet-funk/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>vitaly-zdanevich-overlay</name>

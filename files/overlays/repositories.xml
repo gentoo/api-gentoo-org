@@ -92,7 +92,7 @@
     </owner>
     <source type="git">https://github.com/257/9999.git</source>
     <source type="git">git+ssh://git@github.com/257/9999.git</source>
-    <feed>https://github.com/257/9999/commits/master.atom</feed>
+    <feed>https://github.com/257/9999/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ace</name>

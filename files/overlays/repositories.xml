@@ -1589,7 +1589,7 @@
     </owner>
     <source type="git">https://github.com/feniksa/gentoo-overlay.git</source>
     <source type="git">git+ssh://git@github.com/feniksa/gentoo-overlay.git</source>
-    <feed>https://github.com/feniksa/gentoo-overlay/commits/master.atom</feed>
+    <feed>https://github.com/feniksa/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ferki</name>

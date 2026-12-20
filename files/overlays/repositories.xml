@@ -473,7 +473,7 @@
     </owner>
     <source type="git">https://github.com/chadmed/asahi-overlay.git</source>
     <source type="git">git+ssh://git@github.com/chadmed/asahi-overlay.git</source>
-    <feed>https://github.com/chadmed/asahi-overlay/commits/master.atom</feed>
+    <feed>https://github.com/chadmed/asahi-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>AstroFloyd</name>

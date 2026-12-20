@@ -2800,7 +2800,7 @@
     </owner>
     <source type="git">https://github.com/legoadk/legoadk-overlay.git</source>
     <source type="git">git+ssh://git@github.com/legoadk/legoadk-overlay.git</source>
-    <feed>https://github.com/legoadk/legoadk-overlay/commits/master.atom</feed>
+    <feed>https://github.com/legoadk/legoadk-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>lemon-lime</name>

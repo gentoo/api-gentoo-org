@@ -843,8 +843,7 @@
     </owner>
     <source type="git">https://codeberg.org/bwbuhse/buhserepo.git</source>
     <source type="git">git+ssh://git@codeberg.org/bwbuhse/buhserepo.git</source>
-    <feed>https://codeberg.org/bwbuhse/buhserepo/atom/branch/main</feed>
-    <feed>https://codeberg.org/bwbuhse/buhserepo/rss/branch/main</feed>
+    <feed>https://codeberg.org/bwbuhse/buhserepo.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>bumblebee</name>

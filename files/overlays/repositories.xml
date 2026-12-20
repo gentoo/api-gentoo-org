@@ -580,7 +580,7 @@
       <name>Donjuan Platinum</name>
     </owner>
     <source type="git">https://github.com/BarrenSea/barrensea-overlay.git</source>
-    <feed>https://github.com/BarrenSea/barrensea-overlay/commits/master.atom</feed>
+    <feed>https://github.com/BarrenSea/barrensea-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>batsim</name>

@@ -4762,7 +4762,7 @@
       <name>stefan11111</name>
     </owner>
     <source type="git">https://github.com/stefan11111/stefan_overlay.git</source>
-    <feed>https://github.com/stefan11111/stefan_overlay/commits/master.atom</feed>
+    <feed>https://github.com/stefan11111/stefan_overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>stephdewit</name>

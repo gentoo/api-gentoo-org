@@ -1254,8 +1254,7 @@
     </owner>
     <source type="git">https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay.git</source>
     <source type="git">git+ssh://git@codeberg.org:dm9pZCAq/dm9pZCAq-overlay.git</source>
-    <feed>https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay/atom/branch/master</feed>
-    <feed>https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay/rss/branch/master</feed>
+    <feed>https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>Drauthius</name>

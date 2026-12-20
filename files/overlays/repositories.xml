@@ -4261,7 +4261,7 @@
     </owner>
     <source type="git">https://github.com/RomikB/gentoo-repository.git</source>
     <source type="git">git+ssh://git@github.com/RomikB/gentoo-repository.git</source>
-    <feed>https://github.com/RomikB/gentoo-repository/commits/master.atom</feed>
+    <feed>https://github.com/RomikB/gentoo-repository/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ros-overlay</name>

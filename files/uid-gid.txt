@@ -645,6 +645,7 @@ postdrop			564		208		acct		Used by mail-mta/postfix for postlift. Group removed 
 mdatp				565		565		acct		Used by app-antivirus/mdatp
 pihole				566		566		acct		Used by net-dns/pihole{,-ftl}
 taskchampion			567		567		acct		Used by net-misc/taskchampion-sync-server
+languagetool			568		568		acct		Used by app-text/languagetool
 
 -				750..999	750..999	reserved	Dynamic allocation by user.eclass. Do not use!
 -				1000..60000	1000..60000	reserved	`UID_MIN`..`UID_MAX` / `GID_MIN`..`GID_MAX` in login.defs

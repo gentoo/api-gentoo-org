@@ -1971,7 +1971,7 @@
     </owner>
     <source type="git">https://github.com/Eugeniusz-Gienek/gentooplusplus.git</source>
     <source type="git">git@github.com:Eugeniusz-Gienek/gentooplusplus.git</source>
-    <feed>https://github.com/Eugeniusz-Gienek/gentooplusplus/commits/master/atom</feed>
+    <feed>https://github.com/Eugeniusz-Gienek/gentooplusplus/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gerislay</name>

@@ -1176,18 +1176,6 @@
     <!-- <feed>https://cgit.gentoo.org/dev/dilfridge.git/rss/</feed> -->
   </repo>
   <repo quality="experimental" status="unofficial">
-    <name>dimunyx-overlay</name>
-    <description lang="en">dimunyx's gentoo overlay</description>
-    <homepage>https://github.com/dimunyx/dimunyx-overlay</homepage>
-    <owner type="person">
-      <email>botnarudumitru10@gmail.com</email>
-      <name>dimunyx</name>
-    </owner>
-    <source type="git">https://github.com/dimunyx/dimunyx-overlay.git</source>
-    <source type="git">git+ssh://git@github.com/dimunyx/dimunyx-overlay.git</source>
-    <feed>https://github.com/dimunyx/dimunyx-overlay/commits/main.atom</feed>
-  </repo>
-  <repo quality="experimental" status="unofficial">
     <name>dinolay</name>
     <description lang="en">ar1ja's overlay</description>
     <homepage>https://git.ari.lt/ari/dinolay</homepage>
@@ -1813,8 +1801,7 @@
       <email>anton@sijanec.eu</email>
       <name>Anton Luka Šijanec</name>
     </owner>
-    <source type="git">https://ni.sijanec.eu/sijanec/g</source>
-    <feed>https://ni.sijanec.eu/sijanec/g/atom/?h=master</feed>
+    <source type="git">https://ni.sijanec.eu/git/sijanec/g</source>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gamerlay</name>
@@ -2458,18 +2445,6 @@
     <feed>https://github.com/ShirayukiHimeji/ISKOverlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
-    <name>jabuxas</name>
-    <description lang="en">jabuxas personal overlay</description>
-    <homepage>https://github.com/jabuxas/overlay</homepage>
-    <owner type="person">
-      <email>lucasbarbieri.c@gmail.com</email>
-      <name>Lucas Barbieri</name>
-    </owner>
-    <source type="git">https://github.com/jabuxas/overlay.git</source>
-    <source type="git">git+ssh://git@github.com/jabuxas/overlay.git</source>
-    <feed>https://github.com/jabuxas/overlay/commits/main.atom</feed>
-  </repo>
-  <repo quality="experimental" status="unofficial">
     <name>jacksonchen666</name>
     <description lang="en">jacksonchen666's personal overlay</description>
     <homepage>https://sr.ht/~jacksonchen666/gentoo-overlay/</homepage>
@@ -2658,7 +2633,6 @@
     </owner>
     <source type="git">git://www.ethgen.ch/gentoo/ket-overlay.git</source>
     <source type="git">http://www.ethgen.ch/git/gentoo/ket-overlay.git</source>
-    <source type="git">https://www.ethgen.ch/git/gentoo/ket-overlay.git</source>
     <feed>http://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=atom</feed>
     <!-- <feed>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=atom</feed> -->
     <!-- <feed>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=rss</feed> -->

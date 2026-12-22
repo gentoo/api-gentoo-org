@@ -3394,6 +3394,18 @@
     <feed>https://github.com/ngg/ngg-gentoo-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>nick</name>
+    <description lang="en">Nick's overlay focused on MCP servers and apps ported from other distros</description>
+    <homepage>https://github.com/SDNick484/gentoo-nick</homepage>
+    <owner type="person">
+      <email>SDNick484@gmail.com</email>
+      <name>Nick Andrade</name>
+    </owner>
+    <source type="git">https://github.com/SDNick484/gentoo-nick.git</source>
+    <source type="git">git+ssh://git@github.com/SDNick484/gentoo-nick.git</source>
+    <feed>https://github.com/SDNick484/gentoo-nick/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>nico</name>
     <description lang="en">various ebuilds</description>
     <homepage>https://cgit.gentoo.org/user/nico.git/</homepage>

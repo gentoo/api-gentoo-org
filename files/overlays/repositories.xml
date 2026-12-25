@@ -92,7 +92,7 @@
     </owner>
     <source type="git">https://github.com/257/9999.git</source>
     <source type="git">git+ssh://git@github.com/257/9999.git</source>
-    <feed>https://github.com/257/9999/commits/master.atom</feed>
+    <feed>https://github.com/257/9999/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ace</name>
@@ -115,7 +115,7 @@
       <name>Stefan Menicanin</name>
     </owner>
     <source type="git">https://codeberg.org/ACoolioDude/acooliodude-overlay.git</source>
-    <feed>https://codeberg.org/ACoolioDude/acooliodude-overlay/commits/main.atom</feed>
+    <feed>https://codeberg.org/ACoolioDude/acooliodude-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>activehome</name>
@@ -450,7 +450,7 @@
     </owner>
     <source type="git">https://github.com/arran4/arrans_overlay.git</source>
     <source type="git">git+ssh://git@github.com/arran4/arrans_overlay.git</source>
-    <feed>https://github.com/arran4/arrans_overlay/commits/master.atom</feed>
+    <feed>https://github.com/arran4/arrans_overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>arx-libertatis</name>
@@ -473,7 +473,7 @@
     </owner>
     <source type="git">https://github.com/chadmed/asahi-overlay.git</source>
     <source type="git">git+ssh://git@github.com/chadmed/asahi-overlay.git</source>
-    <feed>https://github.com/chadmed/asahi-overlay/commits/master.atom</feed>
+    <feed>https://github.com/chadmed/asahi-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>AstroFloyd</name>
@@ -499,7 +499,7 @@
     </owner>
     <source type="git">https://github.com/kellermanrivero/asus-vivobook-16-overlay.git</source>
     <source type="git">git+ssh://git@github.com/kellermanrivero/asus-vivobook-16-overlay.git</source>
-    <feed>https://github.com/kellermanrivero/asus-vivobook-16-overlay/commits/master.atom</feed>
+    <feed>https://github.com/kellermanrivero/asus-vivobook-16-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>asusctl-gentoo-overlay</name>
@@ -580,7 +580,7 @@
       <name>Donjuan Platinum</name>
     </owner>
     <source type="git">https://github.com/BarrenSea/barrensea-overlay.git</source>
-    <feed>https://github.com/BarrenSea/barrensea-overlay/commits/master.atom</feed>
+    <feed>https://github.com/BarrenSea/barrensea-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>batsim</name>
@@ -623,7 +623,7 @@
     </owner>
     <source type="git">https://github.com/beatussum/beatussum-overlay.git</source>
     <source type="git">git+ssh://git@github.com/beatussum/beatussum-overlay.git</source>
-    <feed>https://github.com/beatussum/beatussum-overlay/commits/master.atom</feed>
+    <feed>https://github.com/beatussum/beatussum-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>bell07</name>
@@ -657,7 +657,7 @@
     </owner>
     <source type="git">https://github.com/bennypowers/gentoo-overlay.git</source>
     <source type="git">git+ssh://git@github.com/bennypowers/gentoo-overlay.git</source>
-    <feed>https://github.com/bennypowers/gentoo-overlay/commits/master.atom</feed>
+    <feed>https://github.com/bennypowers/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>bentoo</name>
@@ -752,7 +752,7 @@
     </owner>
     <source type="git">https://github.com/blshkv/blshkv-overlay.git</source>
     <source type="git">git@github.com:blshkv/blshkv-overlay.git</source>
-    <feed>https://github.com/blshkv/blshkv-overlay/commits/master.atom</feed>
+    <feed>https://github.com/blshkv/blshkv-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>bobwya</name>
@@ -843,8 +843,7 @@
     </owner>
     <source type="git">https://codeberg.org/bwbuhse/buhserepo.git</source>
     <source type="git">git+ssh://git@codeberg.org/bwbuhse/buhserepo.git</source>
-    <feed>https://codeberg.org/bwbuhse/buhserepo/atom/branch/main</feed>
-    <feed>https://codeberg.org/bwbuhse/buhserepo/rss/branch/main</feed>
+    <feed>https://codeberg.org/bwbuhse/buhserepo.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>bumblebee</name>
@@ -1018,7 +1017,7 @@
     </owner>
     <source type="git">https://github.com/coffeeknife/coffeeknife-overlay.git</source>
     <source type="git">git+ssh://github.com/coffeeknife/coffeeknife-overlay.git</source>
-    <feed>https://github.com/coffeeknife/coffeeknife-overlay/commits/master.atom</feed>
+    <feed>https://github.com/coffeeknife/coffeeknife-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>combinatorica-classica-overlay</name>
@@ -1255,8 +1254,7 @@
     </owner>
     <source type="git">https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay.git</source>
     <source type="git">git+ssh://git@codeberg.org:dm9pZCAq/dm9pZCAq-overlay.git</source>
-    <feed>https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay/atom/branch/master</feed>
-    <feed>https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay/rss/branch/master</feed>
+    <feed>https://codeberg.org/dm9pZCAq/dm9pZCAq-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>Drauthius</name>
@@ -1425,7 +1423,7 @@
     </owner>
     <source type="git">https://github.com/emlove/overlay.git</source>
     <source type="git">git+ssh://git@github.com/emlove/overlay.git</source>
-    <feed>https://github.com/emlove/overlay/commits/master.atom</feed>
+    <feed>https://github.com/emlove/overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>enlightenment-live</name>
@@ -1591,7 +1589,7 @@
     </owner>
     <source type="git">https://github.com/feniksa/gentoo-overlay.git</source>
     <source type="git">git+ssh://git@github.com/feniksa/gentoo-overlay.git</source>
-    <feed>https://github.com/feniksa/gentoo-overlay/commits/master.atom</feed>
+    <feed>https://github.com/feniksa/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ferki</name>
@@ -1803,7 +1801,7 @@
     </owner>
     <source type="git">https://github.com/qwe795138426/fyn-overlay.git</source>
     <source type="git">git@github.com:qwe795138426/fyn-overlay.git</source>
-    <feed>https://github.com/qwe795138426/fyn-overlay/commits/master.atom</feed>
+    <feed>https://github.com/qwe795138426/fyn-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>g</name>
@@ -1897,7 +1895,7 @@
     </owner>
     <source type="git">https://github.com/CanuteTheGreat/gentoo-linux-surface-overlay.git</source>
     <source type="git">git+ssh://git@github.com/CanuteTheGreat/gentoo-linux-surface-overlay.git</source>
-    <feed>https://github.com/CanuteTheGreat/gentoo-linux-surface-overlay/commits/master.atom</feed>
+    <feed>https://github.com/CanuteTheGreat/gentoo-linux-surface-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gentoo-lomiri</name>
@@ -1973,7 +1971,7 @@
     </owner>
     <source type="git">https://github.com/Eugeniusz-Gienek/gentooplusplus.git</source>
     <source type="git">git@github.com:Eugeniusz-Gienek/gentooplusplus.git</source>
-    <feed>https://github.com/Eugeniusz-Gienek/gentooplusplus/commits/master/atom</feed>
+    <feed>https://github.com/Eugeniusz-Gienek/gentooplusplus/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gerislay</name>
@@ -2071,7 +2069,7 @@
     </owner>
     <source type="git">https://github.com/GoGoOtaku/GoGoOverlay.git</source>
     <source type="git">git+ssh://git@github.com/GoGoOtaku/GoGoOverlay.git</source>
-    <feed>https://github.com/GoGoOtaku/GoGoOverlay/commits/master.atom</feed>
+    <feed>https://github.com/GoGoOtaku/GoGoOverlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="official">
     <name>graaff</name>
@@ -2098,7 +2096,7 @@
     </owner>
     <source type="git">https://github.com/windfail/griffon_overlay.git</source>
     <source type="git">git+ssh://git@github.com/windfail/griffon_overlay.git</source>
-    <feed>https://github.com/windfail/griffon_overlay/commits/master.atom</feed>
+    <feed>https://github.com/windfail/griffon_overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gsview-overlay</name>
@@ -2394,7 +2392,7 @@
     </owner>
     <source type="git">https://gitlab.com/HansvonHohenstaufen/imperium.git</source>
     <source type="git">git+ssh://git@gitlab.com/HansvonHohenstaufen/imperium.git</source>
-    <feed>https://gitlab.com/HansvonHohenstaufen/imperium/commits/main.atom</feed>
+    <feed>https://gitlab.com/HansvonHohenstaufen/imperium/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>inode64-overlay</name>
@@ -2802,7 +2800,7 @@
     </owner>
     <source type="git">https://github.com/legoadk/legoadk-overlay.git</source>
     <source type="git">git+ssh://git@github.com/legoadk/legoadk-overlay.git</source>
-    <feed>https://github.com/legoadk/legoadk-overlay/commits/master.atom</feed>
+    <feed>https://github.com/legoadk/legoadk-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>lemon-lime</name>
@@ -2815,7 +2813,7 @@
     </owner>
     <source type="git">https://github.com/lima-limon-inc/lemon-lime-overlay.git</source>
     <source type="git">git+ssh://git@github.com/lima-limon-inc/lemon-lime-overlay.git</source>
-    <feed>https://github.com/lima-limon-inc/lemon-lime-overlay/commits/master.atom</feed>
+    <feed>https://github.com/lima-limon-inc/lemon-lime-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>lemonxah-overlay</name>
@@ -2971,7 +2969,7 @@
     </owner>
     <source type="git">https://codeberg.org/lordbaraa/gentoo-overlay.git</source>
     <source type="git">git+ssh://git@codeberg.org/lordbaraa/gentoo-overlay.git</source>
-    <feed>https://codeberg.org/lordbaraa/gentoo-overlay/commits/main.atom</feed>
+    <feed>https://codeberg.org/lordbaraa/gentoo-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>luke-jr</name>
@@ -3217,7 +3215,7 @@
     </owner>
     <source type="git">https://github.com/mrtnvgr/gentoo-overlay.git</source>
     <source type="git">git+ssh://git@github.com/mrtnvgr/gentoo-overlay.git</source>
-    <feed>https://github.com/mrtnvgr/gentoo-overlay/commits/master.atom</feed>
+    <feed>https://github.com/mrtnvgr/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="official">
     <name>mschiff</name>
@@ -3345,7 +3343,7 @@
     </owner>
     <source type="git">https://github.com/Nowa-Ammerlaan/natinst.git</source>
     <source type="git">git+ssh://git@github.com/Nowa-Ammerlaan/natinst.git</source>
-    <feed>https://github.com/Nowa-Ammerlaan/natinst/commits/master.atom</feed>
+    <feed>https://github.com/Nowa-Ammerlaan/natinst/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>nbdy_overlay</name>
@@ -3440,7 +3438,7 @@
     </owner>
     <source type="git">https://github.com/houseofsuns/nongnu-elpa.git</source>
     <source type="git">git+ssh://git@github.com/houseofsuns/nongnu-elpa.git</source>
-    <feed>https://github.com/houseofsuns/nongnu-elpa/commits/master.atom</feed>
+    <feed>https://github.com/houseofsuns/nongnu-elpa/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>norayr-overlay</name>
@@ -3936,7 +3934,7 @@
     </owner>
     <source type="git">https://github.com/houseofsuns/pypi.git</source>
     <source type="git">git+ssh://git@github.com/houseofsuns/pypi.git</source>
-    <feed>https://github.com/houseofsuns/pypi/commits/master.atom</feed>
+    <feed>https://github.com/houseofsuns/pypi/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>pypi-sci</name>
@@ -4073,10 +4071,7 @@
     <!-- Codeberg has no anonymous ssh access -->
     <source type="git">git+ssh://git@codeberg.org/petr-polezhaev/ratigorsk-auto.git</source>
     <source type="git">git+ssh://git@git.ratigorsk-12.ru/gentoo/ratigorsk-auto.git</source>
-    <feed>https://codeberg.org/petr-polezhaev/ratigorsk-auto/atom/branch/master</feed>
-    <feed>https://codeberg.org/petr-polezhaev/ratigorsk-auto/rss/branch/master</feed>
-    <feed>https://git.ratigorsk-12.ru/gentoo/ratigorsk-auto/atom/branch/master</feed>
-    <feed>https://git.ratigorsk-12.ru/gentoo/ratigorsk-auto/rss/branch/master</feed>
+    <feed>https://codeberg.org/petr-polezhaev/ratigorsk-auto.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>rato-verlay</name>
@@ -4261,7 +4256,7 @@
     </owner>
     <source type="git">https://github.com/RomikB/gentoo-repository.git</source>
     <source type="git">git+ssh://git@github.com/RomikB/gentoo-repository.git</source>
-    <feed>https://github.com/RomikB/gentoo-repository/commits/master.atom</feed>
+    <feed>https://github.com/RomikB/gentoo-repository/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ros-overlay</name>
@@ -4407,7 +4402,7 @@
     </owner>
     <source type="git">https://github.com/nuclear06/GentooOverlay.git</source>
     <source type="git">git+ssh://git@github.com/nuclear06/GentooOverlay.git</source>
-    <feed>https://github.com/nuclear06/GentooOverlay.git/commits/master.atom</feed>
+    <feed>https://github.com/nuclear06/GentooOverlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>SarahMiaOverlay</name>
@@ -4576,8 +4571,7 @@
     </owner>
     <source type="git">https://codeberg.org/zpuskas/sinustrom-gentoo-overlay.git</source>
     <source type="git">git+ssh://git@codeberg.org/zpuskas/sinustrom-gentoo-overlay.git</source>
-    <feed>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay/atom/branch/master</feed>
-    <feed>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay/rss/branch/master</feed>
+    <feed>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>sk-overlay</name>
@@ -4768,7 +4762,7 @@
       <name>stefan11111</name>
     </owner>
     <source type="git">https://github.com/stefan11111/stefan_overlay.git</source>
-    <feed>https://github.com/stefan11111/stefan_overlay/commits/master.atom</feed>
+    <feed>https://github.com/stefan11111/stefan_overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>stephdewit</name>
@@ -4840,7 +4834,6 @@
       <name>Plat</name>
     </owner>
     <source type="git">git://git.stellar-nexus.ru/suckless-extra</source>
-    <feed>https://git.stellar-nexus.ru/suckless-extra/atom.xml</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>suckless_wl_zh</name>
@@ -5358,7 +5351,7 @@
     </owner>
     <source type="git">https://github.com/MagelessMayhem/violet-funk.git</source>
     <source type="git">git+ssh://git@github.com/MagelessMayhem/violet-funk.git</source>
-    <feed>https://github.com/MagelessMayhem/violet-funk/commits/master.atom</feed>
+    <feed>https://github.com/MagelessMayhem/violet-funk/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>vitaly-zdanevich-overlay</name>
@@ -5621,7 +5614,7 @@
     </owner>
     <source type="git">https://github.com/kir68k/xira.git</source>
     <source type="git">git+ssh://git@github.com/kir68k/xira.git</source>
-    <feed>https://github.com/kir68k/xira/commits/master.atom</feed>
+    <feed>https://github.com/kir68k/xira/commits/stream.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>xlibre</name>

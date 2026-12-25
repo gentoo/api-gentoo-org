@@ -4834,7 +4834,6 @@
       <name>Plat</name>
     </owner>
     <source type="git">git://git.stellar-nexus.ru/suckless-extra</source>
-    <feed>https://git.stellar-nexus.ru/suckless-extra/atom.xml</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>suckless_wl_zh</name>

@@ -4497,6 +4497,17 @@
     <!-- <feed>https://cgit.gentoo.org/user/seden.git/rss/</feed> -->
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>seppia</name>
+    <description lang="en">Seppia overlay for personal projects</description>
+    <homepage>https://git.seppia.net/seppia/gentoo-overlay.git/</homepage>
+    <owner type="person">
+      <email>gentoo@seppia.net</email>
+      <name>Salvatore Bellizzi</name>
+    </owner>
+    <source type="git">https://git.seppia.net/seppia/gentoo-overlay.git/</source>
+    <feed>https://git.seppia.net/seppia/gentoo-overlay.git/atom/</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>serioussam</name>
     <description lang="en">Serious Sam Classic v1.10 with mods</description>
     <homepage>https://github.com/tx00100xt/serioussam-overlay</homepage>

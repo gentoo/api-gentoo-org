@@ -2973,6 +2973,16 @@
     <source type="git">git+ssh://git@codeberg.org/lordbaraa/gentoo-overlay.git</source>
     <feed>https://codeberg.org/lordbaraa/gentoo-overlay/commits/main.atom</feed>
   </repo>
+       <repo quality="experimental" status="unofficial">
+       <name>lotrando</name>
+       <description lang="en">OpusFM file manager, Fugis tools and Hyprland extras</description>
+       <homepage>https://opusfm.works/</homepage>
+       <owner type="person">
+         <email>mirek@klikadesigns.cz</email>
+         <name>Mirek "lotrando" Klika</name>
+       </owner>
+       <source type="git">https://opusfm.works/overlay.git</source>
+     </repo>
   <repo quality="experimental" status="unofficial">
     <name>luke-jr</name>
     <description>Misc ebuilds by Luke-Jr</description>

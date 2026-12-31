@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+vim: ft=xml et ts=2 sts=2 sw=2:
+-->
+<mirrors>
+  <mirrorgroup region="North America (rsync.namerica.gentoo.org)" country="CA" countryname="Canada">
+    <mirror>
+      <name>Any available mirror - rsync.ca.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.ca.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Tera-byte Dot Com Inc - rsync1.ca.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync1.ca.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>University of Waterloo - rsync4.ca.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync4.ca.gentoo.org</uri>
+    </mirror>
+    <!--<mirror>
+      <name>FailZero / Genesis Hosting Technologies - rsync7.ca.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync7.ca.gentoo.org</uri>
+    </mirror>-->
+    <mirror>
+      <name>Reenigne - rsync12.ca.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync12.ca.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="North America (rsync.namerica.gentoo.org)" country="US" countryname="USA">
+    <mirror>
+      <name>Any available mirror - rsync.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rochester Institute of Technology - rsync5.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync5.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Steadfast Networks - rsync11.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync11.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rackspace Technology - rsync31.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync31.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>PlanetUnix Networks - rsync32.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync32.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>MIT - rsync34.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync34.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>University of Maryland - rsync35.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync35.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>kernel.org - rsync36.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync36.us.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>mirror.rosely.me - rsync37.us.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync37.us.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="BE" countryname="Belgium">
+    <mirror>
+      <name>Any available mirror - rsync.be.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.be.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>BOINC Team Belgium - rsync1.be.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.be.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <!--<mirrorgroup region="South America (rsync.samerica.gentoo.org)" country="BR" countryname="Brazil">
+    <mirror>
+      <name>Any available mirror - rsync.br.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.br.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>-->
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="BG" countryname="Bulgaria">
+    <mirror>
+      <name>Any available mirror - rsync.bg.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.bg.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Telepoint Ltd - rsync2.bg.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.bg.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="RS" countryname="Serbia">
+    <mirror>
+      <name>Any available mirror - rsync.rs.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.rs.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>sbb.rs - rsync1.rs.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync1.rs.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="CH" countryname="Switzerland">
+    <mirror>
+      <name>Any available mirror - rsync.ch.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.ch.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>MDAPI - rsync1.ch.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.ch.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="CZ" countryname="Czech Republic">
+    <mirror>
+      <name>Any available mirror - rsync.cz.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.cz.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>UPC Česká republika, a.s - rsync1.cz.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.cz.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Sincoolka Mirror (Club Sincoolka, Czech Technical University in Prague) - rsync2.cz.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.cz.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>NIC.CZ - rsync3.cz.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync3.cz.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>vpsfree.cz - rsync4.cz.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync4.cz.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="DE" countryname="Germany">
+    <mirror>
+      <name>Any available mirror - rsync.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Gentoo e.V. - rsync1.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>stealer.net - rsync7.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync7.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>gentoo64.net - rsync8.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync8.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>University of Applied Sciences, Esslingen - rsync9.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync9.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Ruhr-Universität Bochum - rsync10.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync10.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>RWTH Aachen University - rsync15.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync15.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>mirror.netzwerge.de - rsync17.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync17.de.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>ftp.fau.de - rsync18.de.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync18.de.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="DK" countryname="Denmark">
+    <mirror>
+      <name>Any available mirror - rsync.dk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.dk.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>dotsrc.org - rsync1.dk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.dk.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="FR" countryname="France">
+    <mirror>
+      <name>Any available mirror - rsync.fr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.fr.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>soeasyto.com - rsync1.fr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.fr.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Page Asgardius - rsync3.fr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync3.fr.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <!--<mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="IE" countryname="Ireland">
+    <mirror>
+      <name>Any available mirror - rsync.ie.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.ie.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>-->
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="NL" countryname="Netherlands">
+    <mirror>
+      <name>Any available mirror - rsync.nl.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.nl.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Universiteit Twente - rsync2.nl.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync2.nl.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="PL" countryname="Poland">
+    <mirror>
+      <name>Any available mirror - rsync.pl.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.pl.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>All-Day Developer Marcin Wawrzków - rsync8.pl.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync8.pl.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="PT" countryname="Portugal">
+    <mirror>
+      <name>Any available mirror - rsync.pt.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.pt.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rede das Novas Licenciaturas - rsync2.pt.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.pt.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="RO" countryname="Romania">
+    <mirror>
+      <name>Any available mirror - rsync.ro.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.ro.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Romanian Organization Network - rsync3.ro.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync3.ro.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="SE" countryname="Sweden">
+    <mirror>
+      <name>Any available mirror - rsync.se.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.se.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>tnonline.net - rsync1.se.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.se.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Linköping University - Lysator - rsync2.se.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync2.se.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="SK" countryname="Slovakia">
+    <mirror>
+      <name>Any available mirror - rsync.sk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.sk.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Wheel.sk - rsync1.sk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync1.sk.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rainside.sk - rsync3.sk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync3.sk.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Europe (rsync.europe.gentoo.org)" country="UK" countryname="United Kingdom">
+    <mirror>
+      <name>Any available mirror - rsync.uk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.uk.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Bytemark Hosting - rsync2.uk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.uk.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rackspace Technology - rsync4.uk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync4.uk.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>The UK Mirror Service - rsync5.uk.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync5.uk.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Australia (rsync.au.gentoo.org)" country="AU" countryname="Australia">
+    <mirror>
+      <name>Any available mirror - rsync.au.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.au.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Swinburne University of Technology - rsync1.au.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync1.au.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>velladecin - rsync2.au.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.au.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rackspace Technology - rsync3.au.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync3.au.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Asia (rsync.asia.gentoo.org)" country="CN" countryname="China">
+    <mirror>
+      <name>Any available mirror - rsync.cn.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.cn.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rackspace Technology - rsync3.cn.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync3.cn.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Asia (rsync.asia.gentoo.org)" country="JP" countryname="Japan">
+    <mirror>
+      <name>Any available mirror - rsync.jp.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.jp.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>JAIST - rsync3.jp.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync3.jp.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>wide.ad.jp - rsync5.jp.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync5.jp.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Rin Cat - rsync6.jp.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync6.jp.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Asia (rsync.asia.gentoo.org)" country="KR" countryname="South Korea">
+    <mirror>
+      <name>Any available mirror - rsync.kr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.kr.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>KAIST - rsync1.kr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync1.kr.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Keiverse - rsync2.kr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync2.kr.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Keiverse 2 - rsync3.kr.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync3.kr.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Asia (rsync.asia.gentoo.org)" country="RU" countryname="Russia">
+    <mirror>
+      <name>Any available mirror - rsync.ru.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.ru.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Yandex.ru - rsync2.ru.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.ru.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>alexxy.name - rsync4.ru.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync4.ru.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>MEPhI - rsync5.ru.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync5.ru.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Asia (rsync.asia.gentoo.org)" country="TW" countryname="Taiwan">
+    <mirror>
+      <name>Any available mirror - rsync.tw.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync.tw.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>NCTU CSCC - rsync1.tw.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync1.tw.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>National Center for High-Performance Computing - rsync6.tw.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="n" partial="n">rsync://rsync6.tw.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+  <mirrorgroup region="Africa" country="ZA" countryname="South Africa">
+    <mirror>
+      <name>Any available mirror - rsync.za.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync.za.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Interexcel World Connection (Pty) Ltd / Ultimate Linux Solutions (Pty) Ltd - rsync1.za.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync1.za.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>Dimension Data - rsync2.za.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync2.za.gentoo.org</uri>
+    </mirror>
+    <mirror>
+      <name>ZANOG, administered by Ultimate Linux Solutions - rsync3.za.gentoo.org</name>
+      <uri protocol="rsync" ipv4="y" ipv6="y" partial="n">rsync://rsync3.za.gentoo.org</uri>
+    </mirror>
+  </mirrorgroup>
+</mirrors>

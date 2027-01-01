@@ -5022,6 +5022,19 @@
     <feed>https://github.com/Tatsh/tatsh-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>td</name>
+    <description lang="en">Desktop programs that upstream ships mostly as
+      binaries: Discord, Obsidian, Claude Desktop, Keybase, NaviBeat</description>
+    <homepage>https://github.com/techiedesu/td-overlay</homepage>
+    <owner type="person">
+      <email>techiedesu@protonmail.com</email>
+      <name>Vlad Dyshakov</name>
+    </owner>
+    <source type="git">https://github.com/techiedesu/td-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/techiedesu/td-overlay.git</source>
+    <feed>https://github.com/techiedesu/td-overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>telans</name>
     <description lang="en">Overlay from telans - gaming/misc</description>
     <homepage>https://github.com/telans/EBUILDS</homepage>
